@@ -1,0 +1,14 @@
+/* Consumer app.css:  @import "tailwindcss";  @import "aqoui/theme.css";  @source "../node_modules/aqoui/dist"; */
+@theme {
+  --color-aqo-50: #eafbfa;
+  --color-aqo-100: #c9f4f1;
+  --color-aqo-200: #96e8e4;
+  --color-aqo-300: #5ad6d3;
+  --color-aqo-400: #2bbfbf;
+  --color-aqo-500: #10979b;
+  --color-aqo-600: #0a7c80;
+  --color-aqo-700: #0b6266;
+  --color-aqo-800: #0e4e52;
+  --color-aqo-900: #0f4144;
+  --color-aqo-950: #052b2f;
+}
