@@ -12,7 +12,11 @@ import { AqoInput, AqoInputCode, AqoInputFile, AqoInputTags, AqoInputTextarea } 
 import { AqoProgress, AqoProgressCircle } from "./progress";
 import { AqoRadio, AqoRadioCard, AqoRadioGroup } from "./radio";
 import { AqoSelect, AqoSelectItem, type AqoSelectOption, type AqoSelectParams } from "./select";
-
+import { AqoToggleShowcase } from "./toggle";
+import { AqoTooltipShowcase } from "./tooltip";
+import { AqoSliderShowcase } from "./slider";
+import { AqoTagShowcase } from "./tag";
+import { AqoTextEditorShowcase } from "./text-editor";
 
 
 
@@ -606,6 +610,10 @@ export function AqoShowcase() {
     <>
       <AqoAvatarShowcase /><AqoBadgeShowcase /><AqoButtonShowcase /><AqoButtonGroupShowcase /><AqoCheckboxShowcase />
       <AqoDropdownShowcase /><AqoInputShowcase /><AqoProgressShowcase /><AqoRadioShowcase /><AqoSelectShowcase />
+      <AqoToggleShowcase/> <AqoTooltipShowcase/>
+      <AqoSliderShowcase /> <AqoTagShowcase/>
+      <AqoTextEditorShowcase/>
+      {/* <AqoShowcaseAll/> */}
     </>
   );
 }
